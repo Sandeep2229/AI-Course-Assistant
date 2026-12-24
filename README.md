@@ -7,6 +7,10 @@ A production-grade RAG (Retrieval-Augmented Generation) teaching assistant that 
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.29+-red.svg)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-0.4+-purple.svg)
 
+## Try a two-course comparison
+
+Upload two sample syllabi with different due dates. Ask for the first assignment deadline with one course selected, switch courses and repeat. Check each cited passage against the source. Follow the implementation through [document processing](src/document_processor.py), [retrieval](src/retriever.py) and [answer generation](src/llm_chain.py).
+
 ## ✨ Features
 
 ### Core Capabilities
@@ -62,6 +66,7 @@ AI-Course-Assistant/
 
 1. **Clone or navigate to the project directory**:
    ```bash
+   git clone https://github.com/Sandeep2229/AI-Course-Assistant.git
    cd AI-Course-Assistant
    ```
 
