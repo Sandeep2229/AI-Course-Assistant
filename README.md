@@ -250,3 +250,9 @@ This project is open source and available under the MIT License.
 
 Built with ❤️ using LangChain, ChromaDB, and Streamlit
 
+## Architecture at a glance
+
+```mermaid
+flowchart TD
+    A["Upload course documents"] --> B["Retrieve passages scoped to a course"] --> C["Answer with citations"]
+```
